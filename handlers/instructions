@@ -1,0 +1,2 @@
+# Запустите контейнер с переменной окружения для токена 
+docker run -e BOT_TOKEN='8289098137:AAFHaSG3Al2ZwLCZqPesaWTwnR-1kReUbPI' tg_bot

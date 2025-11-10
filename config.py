@@ -1,0 +1,5 @@
+import os
+
+BOT_TOKEN = os.getenv('BOT_TOKEN', '8289098137:AAFHaSG3Al2ZwLCZqPesaWTwnR-1kReUbPI')
+
+HR_GROUP_CHAT_ID = os.getenv('HR_GROUP_CHAT_ID', '-1003190312821')  
